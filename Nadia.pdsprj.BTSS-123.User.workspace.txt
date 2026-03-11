@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn CSA Modules</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f0f4f8;
+            color: #333;
+        }
+        header {
+            background-color: #005f73;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        nav {
+            background-color: #0a9396;
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #94d2bd;
+        }
+        section {
+            background-color: white;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 800px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #005f73;
+        }
+        ul {
+            line-height: 1.6;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #005f73;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Learn Computer System Architecture (CSA)</h1>
+    <p>All modules in one place for easy learning</p>
+</header>
+
+<nav>
+    <a href="#module1">Introduction</a>
+    <a href="#module2">Memory & Storage</a>
+    <a href="#module3">CPU & Processing</a>
+    <a href="#module4">Input & Output</a>
+    <a href="#module5">Networking</a>
+</nav>
+
+<section id="module1">
+    <h2>Module 1: Introduction to CSA</h2>
+    <ul>
+        <li>Computer Components</li>
+        <li>Hardware vs Software</li>
+        <li>System Organization</li>
+        <li>Binary & Data Representation</li>
+    </ul>
+</section>
+
+<section id="module2">
+    <h2>Module 2: Memory & Storage</h2>
+    <ul>
+        <li>RAM, ROM, Cache</li>
+        <li>Secondary Storage</li>
+        <li>Memory Hierarchy</li>
+        <li>Virtual Memory & Paging</li>
+    </ul>
+</section>
+
+<section id="module3">
+    <h2>Module 3: CPU & Processing</h2>
+    <ul>
+        <li>CPU Architecture</li>
+        <li>Registers & ALU</li>
+        <li>Control Unit</li>
+        <li>Instruction Cycle</li>
+    </ul>
+</section>
+
+<section id="module4">
+    <h2>Module 4: Input & Output</h2>
+    <ul>
+        <li>I/O Devices & Interfaces</li>
+        <li>Data Transfer Methods</li>
+        <li>Interrupts & Polling</li>
+    </ul>
+</section>
+
+<section id="module5">
+    <h2>Module 5: Networking & Communication</h2>
+    <ul>
+        <li>Computer Networks Basics</li>
+        <li>Protocols & Topologies</li>
+        <li>Internet & Cloud Basics</li>
+    </ul>
+</section>
+
+<footer>
+    <p>CSA Learning Website &copy; 2026</p>
+</footer>
+
+</body>
+</html>
